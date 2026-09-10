@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Mahmoud | Senior Software Engineer & SRE</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#hero" class="brand">AM<span>.</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <span class="badge">Riyadh, KSA</span>
+                <h1 class="hero-title">Ahmed Mahmoud</h1>
+                <p class="hero-subtitle">Senior Software Engineer & Site Reliability Engineer specializing in enterprise .NET platforms and full-stack systems.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Selected Work</a>
+                    <a href="mailto:ahmed.mahmoud.6618@gmail.com" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container grid-2">
+                <div class="section-label">
+                    <h2>01 / Overview</h2>
+                </div>
+                <div class="section-body">
+                    <p class="lead-text">6+ years of experience delivering enterprise and government digital platforms across KSA and Egypt.</p>
+                    <p>Expertise in designing, optimizing, and maintaining scalable .NET-based systems in production-critical environments. Strong background in RESTful APIs, CI/CD pipelines, containerization, and incident management with a proven track record of improving system reliability and reducing operational overhead.</p>
+                    <div class="education-box">
+                        <h3>Education</h3>
+                        <p><strong>B.Sc. in Computers & Systems Engineering</strong><br>Minia University (2014 – 2019) | GPA: 3.0/4.0</p>
+                        <p><em>Graduation Project:</em> CPS Emulator for Automotive Systems (Grade: A+)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-alt">
+            <div class="container">
+                <div class="section-label">
+                    <h2>02 / Core Capabilities</h2>
+                </div>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="backend">Backend & Architecture</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="devops">DevOps & SRE</button>
+                </div>
+                <div class="skills-grid" id="skillsGrid">
+                    <div class="skill-card" data-category="backend">
+                        <h3>C# & .NET Core</h3>
+                        <p>ASP.NET MVC, Web API, Microservices, SignalR, Entity Framework Core, Dapper.</p>
+                    </div>
+                    <div class="skill-card" data-category="backend">
+                        <h3>Databases & Storage</h3>
+                        <p>SQL Server, MongoDB, Redis caching, Data modeling.</p>
+                    </div>
+                    <div class="skill-card" data-category="frontend">
+                        <h3>Modern Web</h3>
+                        <p>Angular (21+), React, TypeScript, JavaScript, RxJS, Angular Signals.</p>
+                    </div>
+                    <div class="skill-card" data-category="frontend">
+                        <h3>Styling Frameworks</h3>
+                        <p>Tailwind CSS, Angular Material, Bootstrap, HTML5, CSS3.</p>
+                    </div>
+                    <div class="skill-card" data-category="devops">
+                        <h3>Cloud & Infrastructure</h3>
+                        <p>Linux (RHEL), Nginx, Docker, Podman, Kubernetes, Azure Fundamentals.</p>
+                    </div>
+                    <div class="skill-card" data-category="devops">
+                        <h3>SRE & Observability</h3>
+                        <p>Prometheus, Grafana, Incident Management, Background jobs (Hangfire).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-label">
+                    <h2>03 / Professional Path</h2>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>Senior Software Engineer | SRE Engineer</h3>
+                            <span class="timeline-org">SURE International Technology — KSA</span>
+                            <span class="timeline-date">Mar 2022 – Present</span>
+                        </div>
+                        <p>Ensured high availability of large-scale government platforms. Diagnosed production incidents, built internal API monitoring tools, and led deployment automation across Linux servers using Podman, SSO, and Nginx.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>Freelance Programming Instructor</h3>
+                            <span class="timeline-org">Fab / Independent</span>
+                            <span class="timeline-date">Feb 2021 – Present</span>
+                        </div>
+                        <p>Mentored master's and undergraduate students in C#, .NET, SQL, Python, and software engineering principles across KSA and Egypt.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>Software Developer</h3>
+                            <span class="timeline-org">Human IT Solution (HITS) — Egypt</span>
+                            <span class="timeline-date">Nov 2021 – Apr 2022</span>
+                        </div>
+                        <p>Developed backend microservices for a national-scale educational platform (Egypt ICT Skills Portal), improving scalability via containerization.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section bg-alt">
+            <div class="container">
+                <div class="section-label">
+                    <h2>04 / Featured Case Studies</h2>
+                </div>
+                <div class="projects-list">
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-meta">Ministry Platform</span>
+                            <h3>Tourism Licensing Gateway (TLG)</h3>
+                            <p>Ensured high availability for critical tourism operations. Built custom SRE tools including Attachment Management Automation and K2 Workflow Processors.</p>
+                            <ul class="tech-tags">
+                                <li>.NET Core 3.1</li>
+                                <li>K2 BPM</li>
+                                <li>SQL Server</li>
+                                <li>Nginx</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-meta">National Development</span>
+                            <h3>NDF Platform modernization</h3>
+                            <p>Modernized platform architecture integrating Directus Headless CMS, Podman containerization, RHEL Linux environments, and SSL/SSO configurations.</p>
+                            <ul class="tech-tags">
+                                <li>Directus</li>
+                                <li>Node.js</li>
+                                <li>Podman</li>
+                                <li>TypeScript</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-meta">Full-Stack Platform</span>
+                            <h3>E-Commerce Tools Shop</h3>
+                            <p>Engineered a scalable platform using Clean Architecture, Specification Pattern, Redis caching, Angular 21 Standalone Components, SignalR, and Stripe Webhooks.</p>
+                            <ul class="tech-tags">
+                                <li>.NET</li>
+                                <li>Angular 21</li>
+                                <li>Redis</li>
+                                <li>Tailwind CSS</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container grid-2">
+                <div>
+                    <h2>05 / Let's Connect</h2>
+                    <p class="lead-text">Open to technical consultations, architectural conversations, or engineering inquiries.</p>
+                </div>
+                <div>
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your full name">
+                            <span class="error-msg">Please enter your name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="name@domain.com">
+                            <span class="error-msg">Please enter a valid email address.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Tell me about your inquiry..."></textarea>
+                            <span class="error-msg">Please write a message.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p id="formStatus" class="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Ahmed Mahmoud. Engineered with intent.</p>
+            <div class="social-links">
+                <a href="mailto:ahmed.mahmoud.6618@gmail.com">Email</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
