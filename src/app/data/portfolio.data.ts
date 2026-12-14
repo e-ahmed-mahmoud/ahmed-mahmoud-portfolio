@@ -46,6 +46,16 @@ export interface CertificationItem {
   issuer: string;
 }
 
+export interface CertificationItem {
+  title: string;
+  issuer: string;
+  issuerBadge: string;
+  issuedDate?: string;
+  credentialId?: string;
+  credentialUrl?: string;
+  skills?: string[];
+}
+
 export const PORTFOLIO_DATA = {
   profile: {
     profileImage: './myImage.png',
