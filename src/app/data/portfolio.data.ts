@@ -1,3 +1,12 @@
+export interface LinkedInCertificationItem {
+  title: string;
+  issuer: string;
+  issuerBadge: string;
+  issuedDate?: string;
+  credentialId?: string;
+  credentialUrl?: string;
+  skills?: string[];
+}
 export interface KpiStat {
   value: string;
   label: string;
@@ -269,6 +278,7 @@ export const PORTFOLIO_DATA = {
       description:
         'Modernized enterprise digital platform using Next.js, TypeScript, and Directus Headless CMS; deployed on RHEL Linux with Nginx, SSL/TLS, Podman, SSO, and Google Cloud Storage.',
       stack: ['Next.js', 'TypeScript', 'Directus', 'GCP', 'Podman', 'Nginx', 'SSO'],
+      liveUrl: 'https://ndf.gov.sa',
     },
     {
       title: 'TLG — Tourism Licensing Gateway (KSA Ministry of Tourism)',
@@ -286,7 +296,7 @@ export const PORTFOLIO_DATA = {
       description:
         'Clean Architecture platform featuring Specification Pattern, Redis cart caching, SignalR real-time notifications, Stripe webhooks, HTTP-only cookie auth, and Angular 21 (Signals + Tailwind + Material).',
       stack: ['.NET', 'EF Core', 'Redis', 'Angular 21', 'Signals', 'SignalR', 'Stripe', 'Tailwind'],
-      githubUrl: 'https://github.com/ahmed-mahmoud',
+      githubUrl: 'https://github.com/e-ahmed-mahmoud/E_CommereToolsShop.git',
     },
     {
       title: 'Survey Basket — Enterprise Survey Platform',
@@ -295,7 +305,7 @@ export const PORTFOLIO_DATA = {
       description:
         'Scalable .NET 10 & Angular 21 survey platform with JWT refresh-token rotation, RBAC, Hangfire background jobs, Serilog structured logging, rate limiting, and API versioning.',
       stack: ['.NET 10', 'Angular 21', 'EF Core', 'Hangfire', 'Serilog', 'JWT / RBAC'],
-      githubUrl: 'https://github.com/ahmed-mahmoud',
+      githubUrl: 'https://github.com/e-ahmed-mahmoud/Survey-Basket-ahmed6618.git',
     },
     {
       title: 'Mobile Store System — Event-Driven Microservices',
@@ -304,7 +314,8 @@ export const PORTFOLIO_DATA = {
       description:
         'Distributed e-commerce backend built with DDD, CQRS, Ocelot API Gateway, RabbitMQ event bus, JWT auth, and Docker containerization.',
       stack: ['.NET Core', 'Microservices', 'RabbitMQ', 'Ocelot', 'CQRS / DDD', 'Docker'],
-      githubUrl: 'https://github.com/ahmed-mahmoud',
+      githubUrl:
+        'https://github.com/e-ahmed-mahmoud/DemoMobileStoreSystemWithDotnetMicroservicesApp.git',
     },
     {
       title: "Egypt ICT Skills Portal (MCIT) & Monsha'at SME Platform",
@@ -330,7 +341,7 @@ export const PORTFOLIO_DATA = {
     publication: {
       title: 'Optimal Control of Lane Keeping System',
       publisher: 'IEEE.org',
-      url: 'https://ieeexplore.ieee.org',
+      url: 'https://ieeexplore.ieee.org/document/9027294',
     },
     scholarship: {
       title: 'Advanced Front-End Web Development',
@@ -339,11 +350,148 @@ export const PORTFOLIO_DATA = {
     },
   },
 
+  //   : [
+  //     { title: 'Microsoft Full-Stack Developer', issuer: 'Microsoft' },
+  //     { title: 'Deployment and DevOps', issuer: 'Microsoft' },
+  //     { title: 'Data Structures and Algorithms', issuer: 'Microsoft' },
+  //     { title: 'Google AI Professional Certificate', issuer: 'Google' },
+  //     { title: 'ReactJS & Database Fundamentals', issuer: 'Mahara-Tech ITI' },
+  //   ] as CertificationItem[],
+
   certifications: [
-    { title: 'Microsoft Full-Stack Developer', issuer: 'Microsoft' },
-    { title: 'Deployment and DevOps', issuer: 'Microsoft' },
-    { title: 'Data Structures and Algorithms', issuer: 'Microsoft' },
-    { title: 'Google AI Professional Certificate', issuer: 'Google' },
-    { title: 'ReactJS & Database Fundamentals', issuer: 'Mahara-Tech ITI' },
-  ] as CertificationItem[],
+    {
+      title: 'AI Foundations: How Artificial Intelligence Works',
+      issuer: 'IBM',
+      issuerBadge: 'IBM',
+      issuedDate: 'Issued Dec 2026',
+      credentialId: 'RFFW2O3ZO6T8',
+      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/RFFW2O3ZO6T8',
+      skills: ['Artificial Intelligence (AI)', 'AI Prompting', '+1 skill'],
+    },
+    {
+      title: 'Google AI Professional Certificate',
+      issuer: 'Google',
+      issuerBadge: 'G',
+      issuedDate: 'Issued Oct 2026',
+      credentialId: 'I6APRV1HMAND',
+      credentialUrl: 'https://www.coursera.org/account/accomplishments/specialization/I6APRV1HMAND',
+      skills: ['Artificial Intelligence (AI)', 'AI Prompting'],
+    },
+    {
+      title: 'Microsoft Full-Stack Developer',
+      issuer: 'Microsoft',
+      issuerBadge: 'MS',
+      credentialId: '86RLO4VX4SPA',
+      credentialUrl:
+        'https://www.coursera.org/account/accomplishments/professional-cert/certificate/86RLO4VX4SPA',
+      skills: ['Blazor', 'Full-Stack Development', '+1 skill'],
+    },
+    {
+      title: 'Deployment and DevOps',
+      issuer: 'Microsoft',
+      issuerBadge: 'MS',
+      issuedDate: 'Issued Oct 2026',
+      credentialId: 'R2O58SZKQRI9',
+      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/R2O58SZKQRI9',
+      skills: ['DevOps', 'Azure DevOps Server'],
+    },
+    {
+      title: 'Data Structures and Algorithms',
+      issuer: 'Microsoft',
+      issuerBadge: 'MS',
+      issuedDate: 'Issued Oct 2026',
+      credentialId: '5JTM7XNFZKXJ',
+      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/5JTM7XNFZKXJ',
+      skills: ['Algorithms', 'Data Structures'],
+    },
+    {
+      title: 'Back-End Development with .NET',
+      issuer: 'Microsoft',
+      issuerBadge: 'MS',
+      issuedDate: 'Issued Sep 2026',
+      credentialId: 'URZDTP9N2ZEM',
+      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/URZDTP9N2ZEM',
+    },
+    {
+      title: 'Blazor for Front-End Development',
+      issuer: 'Microsoft',
+      issuerBadge: 'MS',
+      issuedDate: 'Issued Sep 2026',
+      credentialId: 'E7SZLMW8Q112',
+      credentialUrl: 'https://www.coursera.org/account/accomplishments/verify/E7SZLMW8Q112',
+      skills: ['Blazor'],
+    },
+    {
+      title: 'Foundations of Coding Full-Stack',
+      issuer: 'Microsoft',
+      issuerBadge: 'MS',
+      issuedDate: 'Issued Jul 2026',
+      credentialId: 'ZD0OKSFXR8AX',
+      credentialUrl: 'https://coursera.org/verify/ZD0OKSFXR8AX',
+      skills: ['Full-Stack Development'],
+    },
+    {
+      title: 'Foundational C# with Microsoft',
+      issuer: 'freeCodeCamp',
+      issuerBadge: 'fCC',
+      issuedDate: 'Issued Nov 2024',
+      credentialId: 'ahmedmahmoud6618-fcswm',
+      credentialUrl:
+        'https://freecodecamp.org/certification/AhmedMahmoud6618/foundational-c-sharp-with-microsoft',
+      skills: ['C#'],
+    },
+    {
+      title: 'TypeScript Fundamentals',
+      issuer: 'Information Technology Institute (ITI)',
+      issuerBadge: 'ITI',
+      issuedDate: 'Issued Sep 2021',
+      credentialId: 'hwans4mykI',
+      credentialUrl:
+        'https://drive.google.com/file/d/1EJZP0aXV7A_kt3ZC1JNuJmb9Wr6VU73m/view?usp=sharing',
+    },
+    {
+      title: 'React JS',
+      issuer: 'Information Technology Institute (ITI)',
+      issuerBadge: 'ITI',
+      issuedDate: 'Issued Mar 2021',
+      credentialId: 'iVtjcS4fOR',
+      credentialUrl:
+        'https://drive.google.com/file/d/1agq3dqw12kWCyakoAqCIlKrhylQ79oa1/view?usp=sharing',
+    },
+    {
+      title: 'Modern JavaScript: ES6 and beyond',
+      issuer: 'Information Technology Institute (ITI)',
+      issuerBadge: 'ITI',
+      issuedDate: 'Issued Feb 2021',
+      credentialId: 'FdtBjEDHwf',
+      credentialUrl:
+        'https://drive.google.com/file/d/1fiP5fitwX6dwGvyqjE0bJDRV4Z7lv3gv/view?usp=sharing',
+    },
+    {
+      title: 'Database Fundamentals',
+      issuer: 'Information Technology Institute (ITI)',
+      issuerBadge: 'ITI',
+      issuedDate: 'Issued Feb 2021',
+      credentialId: 'FManciRV3P',
+      credentialUrl:
+        'https://drive.google.com/file/d/1TGz6JAABlCgjlwUK6H83GDFYHsy9kz58/view?usp=sharing',
+    },
+    {
+      title: 'Learn HTML & CSS',
+      issuer: 'Information Technology Institute (ITI)',
+      issuerBadge: 'ITI',
+      issuedDate: 'Issued Dec 2020',
+      credentialId: 'wnvENhXCFB',
+      credentialUrl:
+        'https://drive.google.com/file/d/1MIfUrMsZjxi3zChUZ9cwyQwyifZftJ4k/view?usp=sharing',
+    },
+    {
+      title: 'Python and PyQt5',
+      issuer: 'Udemy',
+      issuerBadge: 'U',
+      issuedDate: 'Issued Apr 2019',
+      credentialId: 'UC-1ZW75LKT',
+      credentialUrl: 'http://ude.my/UC-1ZW75LKT',
+    },
+  ] as LinkedInCertificationItem[],
 };

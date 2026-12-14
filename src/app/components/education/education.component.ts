@@ -2,16 +2,6 @@ import { Component, computed, signal } from '@angular/core';
 import { PORTFOLIO_DATA } from '../../data/portfolio.data';
 import { ScrollRevealDirective } from '../../directives/scroll-reveal.directive';
 
-export interface LinkedInCertificationItem {
-  title: string;
-  issuer: string;
-  issuerBadge: string;
-  issuedDate?: string;
-  credentialId?: string;
-  credentialUrl?: string;
-  skills?: string[];
-}
-
 @Component({
   selector: 'app-education',
   standalone: true,
@@ -95,7 +85,7 @@ export interface LinkedInCertificationItem {
                   </a>
                 </div>
                 <h4 class="text-base font-bold text-white mt-3 leading-snug">
-                  "{{ edu.publication.title }}"
+                  {{ edu.publication.title }}
                 </h4>
                 <p class="text-xs text-slate-400 mt-1.5">
                   Published on {{ edu.publication.publisher }}
@@ -246,143 +236,7 @@ export interface LinkedInCertificationItem {
 export class EducationComponent {
   edu = PORTFOLIO_DATA.education;
 
-  private allCerts: LinkedInCertificationItem[] = [
-    {
-      title: 'AI Foundations: How Artificial Intelligence Works',
-      issuer: 'IBM',
-      issuerBadge: 'IBM',
-      issuedDate: 'Issued Dec 2026',
-      credentialId: 'RFFW2O3ZO6T8',
-      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/RFFW2O3ZO6T8',
-      skills: ['Artificial Intelligence (AI)', 'AI Prompting', '+1 skill'],
-    },
-    {
-      title: 'Google AI Professional Certificate',
-      issuer: 'Google',
-      issuerBadge: 'G',
-      issuedDate: 'Issued Oct 2026',
-      credentialId: 'I6APRV1HMAND',
-      credentialUrl: 'https://www.coursera.org/account/accomplishments/specialization/I6APRV1HMAND',
-      skills: ['Artificial Intelligence (AI)', 'AI Prompting'],
-    },
-    {
-      title: 'Microsoft Full-Stack Developer',
-      issuer: 'Microsoft',
-      issuerBadge: 'MS',
-      credentialId: '86RLO4VX4SPA',
-      credentialUrl:
-        'https://www.coursera.org/account/accomplishments/professional-cert/certificate/86RLO4VX4SPA',
-      skills: ['Blazor', 'Full-Stack Development', '+1 skill'],
-    },
-    {
-      title: 'Deployment and DevOps',
-      issuer: 'Microsoft',
-      issuerBadge: 'MS',
-      issuedDate: 'Issued Oct 2026',
-      credentialId: 'R2O58SZKQRI9',
-      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/R2O58SZKQRI9',
-      skills: ['DevOps', 'Azure DevOps Server'],
-    },
-    {
-      title: 'Data Structures and Algorithms',
-      issuer: 'Microsoft',
-      issuerBadge: 'MS',
-      issuedDate: 'Issued Oct 2026',
-      credentialId: '5JTM7XNFZKXJ',
-      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/5JTM7XNFZKXJ',
-      skills: ['Algorithms', 'Data Structures'],
-    },
-    {
-      title: 'Back-End Development with .NET',
-      issuer: 'Microsoft',
-      issuerBadge: 'MS',
-      issuedDate: 'Issued Sep 2026',
-      credentialId: 'URZDTP9N2ZEM',
-      credentialUrl: 'https://www.coursera.org/account/accomplishments/records/URZDTP9N2ZEM',
-    },
-    {
-      title: 'Blazor for Front-End Development',
-      issuer: 'Microsoft',
-      issuerBadge: 'MS',
-      issuedDate: 'Issued Sep 2026',
-      credentialId: 'E7SZLMW8Q112',
-      credentialUrl: 'https://www.coursera.org/account/accomplishments/verify/E7SZLMW8Q112',
-      skills: ['Blazor'],
-    },
-    {
-      title: 'Foundations of Coding Full-Stack',
-      issuer: 'Microsoft',
-      issuerBadge: 'MS',
-      issuedDate: 'Issued Jul 2026',
-      credentialId: 'ZD0OKSFXR8AX',
-      credentialUrl: 'https://coursera.org/verify/ZD0OKSFXR8AX',
-      skills: ['Full-Stack Development'],
-    },
-    {
-      title: 'Foundational C# with Microsoft',
-      issuer: 'freeCodeCamp',
-      issuerBadge: 'fCC',
-      issuedDate: 'Issued Nov 2024',
-      credentialId: 'ahmedmahmoud6618-fcswm',
-      credentialUrl:
-        'https://freecodecamp.org/certification/AhmedMahmoud6618/foundational-c-sharp-with-microsoft',
-      skills: ['C#'],
-    },
-    {
-      title: 'TypeScript Fundamentals',
-      issuer: 'Information Technology Institute (ITI)',
-      issuerBadge: 'ITI',
-      issuedDate: 'Issued Sep 2021',
-      credentialId: 'hwans4mykI',
-      credentialUrl:
-        'https://drive.google.com/file/d/1EJZP0aXV7A_kt3ZC1JNuJmb9Wr6VU73m/view?usp=sharing',
-    },
-    {
-      title: 'React JS',
-      issuer: 'Information Technology Institute (ITI)',
-      issuerBadge: 'ITI',
-      issuedDate: 'Issued Mar 2021',
-      credentialId: 'iVtjcS4fOR',
-      credentialUrl:
-        'https://drive.google.com/file/d/1agq3dqw12kWCyakoAqCIlKrhylQ79oa1/view?usp=sharing',
-    },
-    {
-      title: 'Modern JavaScript: ES6 and beyond',
-      issuer: 'Information Technology Institute (ITI)',
-      issuerBadge: 'ITI',
-      issuedDate: 'Issued Feb 2021',
-      credentialId: 'FdtBjEDHwf',
-      credentialUrl:
-        'https://drive.google.com/file/d/1fiP5fitwX6dwGvyqjE0bJDRV4Z7lv3gv/view?usp=sharing',
-    },
-    {
-      title: 'Database Fundamentals',
-      issuer: 'Information Technology Institute (ITI)',
-      issuerBadge: 'ITI',
-      issuedDate: 'Issued Feb 2021',
-      credentialId: 'FManciRV3P',
-      credentialUrl:
-        'https://drive.google.com/file/d/1TGz6JAABlCgjlwUK6H83GDFYHsy9kz58/view?usp=sharing',
-    },
-    {
-      title: 'Learn HTML & CSS',
-      issuer: 'Information Technology Institute (ITI)',
-      issuerBadge: 'ITI',
-      issuedDate: 'Issued Dec 2020',
-      credentialId: 'wnvENhXCFB',
-      credentialUrl:
-        'https://drive.google.com/file/d/1MIfUrMsZjxi3zChUZ9cwyQwyifZftJ4k/view?usp=sharing',
-    },
-    {
-      title: 'Python and PyQt5',
-      issuer: 'Udemy',
-      issuerBadge: 'U',
-      issuedDate: 'Issued Apr 2019',
-      credentialId: 'UC-1ZW75LKT',
-      credentialUrl: 'http://ude.my/UC-1ZW75LKT',
-    },
-  ];
-
+  allCerts = PORTFOLIO_DATA.certifications;
   issuerFilters = ['All', 'Microsoft', 'Google', 'IBM', 'ITI', 'freeCodeCamp', 'Udemy'];
   selectedIssuer = signal<string>('All');
   showAll = signal<boolean>(false);
